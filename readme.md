@@ -72,6 +72,7 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [Nor Canvas](https://norcanvas.com/) - Hosted infinite-canvas workbench for generating, connecting, and recombining AI images, text, and short videos; new accounts receive 100 welcome credits.
 - [BeatMV](https://beatmv.ai/) - AI music video generator that turns any song or MP3 into a beat-synced video
 - [Vidmoat](https://www.vidmoat.com/) - Hosted AI video editor: describe the edit in chat, review it on a real multi-track timeline, render MP4; free plan, paid from $19/mo
+- [SpokesX](https://www.spokesx.com/) - Web workspace for actor-led AI spokesperson videos and prompt-based video/image generation (Seedance, Veo, Nano Banana 2) with reusable brand profiles, upfront credit quotes, pre-publish review, and local MP4 export; paid plans from $49/mo, plus free no-login planning tools.
 
 ## Personal/Productivity
 - [ChatSequel](https://chromewebstore.google.com/detail/cdkihfdcmchokmfbpeglffiiknmmjdcj) - Free Chrome extension for timed ChatGPT continuation, per-tab controls, countdowns, and context handoff.
